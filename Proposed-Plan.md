@@ -17,6 +17,10 @@ The plan for the GSoC coding period is elucidated below.
 | Week Twelve                                                                                                                                                                                                                    | August 31st - September 6th    | Test again and see if code can be faster.                                                                        |       |
 | Week Thirteen                                                                                                                                                                                                                  | September 7th - September 12th | Complete documentation and support for the project.                                                              |       |
 
+---
+
+## Deliverables
+
 **Deliverable 1**: Trained Model(s) on the custom dataset. Documented, modularised code for the models. _(After week 6)_
 
 **Final Evaluation Objectives**: A machine translation model trained on custom data with an accuracy comparable to general translation services. If not better. Well-documented and modular code that can be extended easily later. _(End of the project)_
