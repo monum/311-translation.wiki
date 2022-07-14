@@ -3,5 +3,3 @@
 ---
 
 ## Sequence-to-Sequence Transformer
-
----
